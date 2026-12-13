@@ -2,7 +2,7 @@
 
 **MUH-920 Mühendislikte Yapay Zeka Uygulamaları. Undergraduate faculty-wide common elective course, Süleyman Demirel University, Faculty of Engineering and Natural Sciences**
 
-Instructor: Prof. Dr. Utku Kose, Department of Computer Engineering, Süleyman Demirel University. Contact: utkukose@sdu.edu.tr, utkukose@gmail.com. Last update: October 2026.
+Instructor: Prof. Dr. Utku Kose, Department of Computer Engineering, Süleyman Demirel University. Contact: utkukose@sdu.edu.tr, utkukose@gmail.com. First version: September 2026. Last update: December 2026.
 
 ## Course information
 

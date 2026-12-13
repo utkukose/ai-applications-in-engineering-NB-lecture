@@ -12,7 +12,7 @@
 
 ## Overview
 
-The first half of the course encoded knowledge by hand: search heuristics, rules, membership functions and cost functions. Machine learning takes the opposite route and estimates a model from examples [1]. This week introduces the workflow that every data-driven engineering project follows, from the question and the data to validation and deployment [2], and applies it to regression: predicting a continuous quantity. The core case predicts the compressive strength of concrete from its mix and age, a problem studied with neural networks by Yeh [3, 4] and rooted in Abrams' water-cement rule [5]. A switch in the notebook repeats the whole pipeline on datasets from power plants, buildings, aerodynamics, gas turbines, superconductors and garment production.
+The first half of the course encoded knowledge by hand: search heuristics, rules, membership functions and cost functions. Machine learning takes the opposite route and estimates a model from examples [1]. The week opens with a map of machine learning: Supervised, unsupervised and reinforcement learning and their tasks, from regression and classification to clustering, dimensionality reduction, anomaly detection and policies. This week introduces the workflow that every data-driven engineering project follows, from the question and the data to validation and deployment [2], and applies it to regression: predicting a continuous quantity. Linear regression, ridge and lasso, nearest neighbours, regression trees, random forests and gradient boosting are then treated one at a time. The core case predicts the compressive strength of concrete from its mix and age, a problem studied with neural networks by Yeh [3, 4] and rooted in Abrams' water-cement rule [5]. A switch in the notebook repeats the whole pipeline on datasets from power plants, buildings, aerodynamics, gas turbines, superconductors and garment production.
 
 **Estimated study time:** 9 to 11 hours.
 
@@ -20,16 +20,17 @@ The first half of the course encoded knowledge by hand: search heuristics, rules
 
 ## Learning outcomes
 
-By the end of the week, students are expected to describe the stages of a machine learning project, to load, inspect and clean a tabular dataset with pandas, to split data into training, validation and test sets and use cross-validation, to fit and compare linear, regularised, nearest-neighbour and tree-based regressors with scikit-learn, to report MAE, RMSE and the coefficient of determination, to read parity and residual plots, and to recognise data leakage.
+By the end of the week, students are expected to distinguish supervised, unsupervised and reinforcement learning and their tasks, and to describe the stages of a machine learning project. They should be able to load, inspect and clean a tabular dataset with pandas, to split data into training, validation and test sets and use cross-validation, and to fit and compare linear, regularised, nearest-neighbour and tree-based regressors with scikit-learn. Finally, they should be able to explain how regression trees, random forests and gradient boosting form their predictions, to report MAE, RMSE and the coefficient of determination, to read parity and residual plots, and to recognise data leakage.
 
 ## Week at a glance
 
 ```mermaid
 flowchart LR
+  K["Map of machine learning: kinds and tasks"] --> Q
   Q["Engineering question"] --> D["Data: provenance, units, quality"]
   D --> E["Exploration and features"]
   E --> S["Split: train, validation, test"]
-  S --> M["Models: linear, ridge, k-NN, trees, ensembles"]
+  S --> M["Models: linear, ridge and lasso, k-NN, trees, forests, boosting"]
   M --> V["Cross-validation and metrics"]
   V --> T["Final test and residual analysis"]
   D --> L["Leakage checks"]
@@ -40,9 +41,9 @@ flowchart LR
 
 | Material | What it contains | Link |
 |---|---|---|
-| Lecture page | Six sections with formulas, nine worked examples, four knowledge checks, an animation, a figure and six review cards | [Open the lecture page](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html) |
+| Lecture page | Twelve sections, ten of them with formulas, thirteen worked examples, eight knowledge checks, an animation, eight figures and six review cards | [Open the lecture page](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html) |
 | Lecture notes | The printable version of the week: the lecture with its formulas and worked examples, Python step 7 and the outputs of its code, followed by the discipline challenges and the tasks | [Open the PDF](Week07_Lecture_Notes.pdf) |
-| Interactive lab | *Regression studio: Complexity, validation and leakage*, with seven interactive parts, a self-assessment of six questions, three reflection prompts and an exportable learning log | [Open the lab](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lab.html) |
+| Interactive lab | *Regression studio: Complexity, validation and leakage*, with eleven interactive parts, a self-assessment of six questions, three reflection prompts and an exportable learning log | [Open the lab](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lab.html) |
 | Colab notebook | Python step 7: Tables with pandas and honest evaluation with scikit-learn, followed by six hands-on sections with exercises and immediate feedback | [Open in Colab](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb), [view on GitHub](NB07_ml_workflow_regression.ipynb) |
 
 ## Contents
@@ -53,9 +54,15 @@ flowchart LR
 | [The workflow of a data-driven project](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#the-workflow-of-a-data-driven-project) | [1. The concrete dataset](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-1) |
 | [Honest evaluation: Splits and cross-validation](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#honest-evaluation-splits-and-cross-validation) | [2. Exploration and a physically motivated feature](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-2) |
 | [Models for regression](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#models-for-regression) | [3. Split first, then compare models with cross-validation](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-3) |
-| [Measuring errors](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#measuring-errors) | [4. One final test, with plots](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-4) |
-| [Data leakage](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#data-leakage) | [5. A leakage experiment](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-5) |
-| [Review cards](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#review-cards) | [6. The discipline switch](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-6) |
+| [Linear regression and least squares](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#linear-regression-and-least-squares) | [4. One final test, with plots](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-4) |
+| [Regularisation: Ridge and lasso](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#regularisation-ridge-and-lasso) | [5. A leakage experiment](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-5) |
+| [Nearest neighbours](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#nearest-neighbours) | [6. The discipline switch](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-07/NB07_ml_workflow_regression.ipynb#scrollTo=section-6) |
+| [Regression trees](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#regression-trees) |  |
+| [Random forests](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#random-forests) |  |
+| [Gradient boosting](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#gradient-boosting) |  |
+| [Measuring errors](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#measuring-errors) |  |
+| [Data leakage](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#data-leakage) |  |
+| [Review cards](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-07/lecture.html#review-cards) |  |
 
 The links of the notebook column open the notebook at the chosen part. Most parts use the setup cell and the results of the parts above them: Runtime > Run before (Ctrl+F8) in Colab runs those cells first. If they have not run in the current session, the first code cell of the part stops with a message.
 
@@ -140,4 +147,4 @@ Both assignments are optional. During an active semester, the weekly task can be
 
 ---
 
-<sub>Artificial Intelligence Applications in Engineering. Prof. Dr. Utku Kose, Süleyman Demirel University. ORCID [0000-0002-9652-6415](https://orcid.org/0000-0002-9652-6415). Content licensed under CC BY 4.0, code under MIT. This course is updated in line with current developments in the field. Last update: October 2026.</sub>
+<sub>Artificial Intelligence Applications in Engineering. Prof. Dr. Utku Kose, Süleyman Demirel University. ORCID [0000-0002-9652-6415](https://orcid.org/0000-0002-9652-6415). Content licensed under CC BY 4.0, code under MIT. This course is updated in line with current developments in the field. First version: September 2026. Last update: December 2026.</sub>

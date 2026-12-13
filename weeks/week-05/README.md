@@ -12,18 +12,20 @@
 
 ## Overview
 
-Design problems rarely come with gradients. The objective may be the output of a finite element model, a circuit simulator or a production line model; variables may be integers; and the landscape may have many local optima. Evolutionary algorithms search such spaces with a population of candidate designs that is improved by selection, recombination and mutation [1, 2, 3]. This week develops genetic algorithms and differential evolution, handles engineering constraints, and introduces multi-objective optimisation with Pareto fronts [4, 5, 6]. The running example is the minimum-mass design of a steel cantilever beam, whose optimum can also be found by hand, so that every algorithm can be checked against the truth.
+Design problems rarely come with gradients. The objective may be the output of a finite element model, a circuit simulator or a production line model; variables may be integers; and the landscape may have many local optima. Evolutionary algorithms search such spaces with a population of candidate designs that is improved by selection, recombination and mutation [1, 2, 3]. This week opens with intelligent optimisation, which divides into evolutionary computation and swarm intelligence, and with the classes of optimisation problems. A problem has one objective or several, and its variables are continuous or combinatorial. It then develops genetic algorithms and differential evolution, handles engineering constraints, and introduces multi-objective optimisation with Pareto fronts [4, 5, 6]. The running example is the minimum-mass design of a steel cantilever beam, whose optimum can also be found by hand, so that every algorithm can be checked against the truth.
 
 **Estimated study time:** 9 to 11 hours.
 
 ## Learning outcomes
 
-By the end of the week, students are expected to formulate a design problem with variables, objective and constraints, to explain selection, crossover, mutation and elitism in a genetic algorithm, to implement a real-coded genetic algorithm and use differential evolution from SciPy, to handle constraints with penalties and feasibility rules, to interpret convergence curves over several random seeds, and to construct and read a Pareto front of two conflicting objectives.
+By the end of the week, students are expected to place an optimisation problem in its class by the number of objectives and the kind of variables, and to formulate a design problem with variables, objective and constraints. They should be able to explain selection, crossover, mutation and elitism in a genetic algorithm, and to implement a real-coded genetic algorithm and use differential evolution from SciPy. Finally, they should be able to handle constraints with penalties and feasibility rules, to interpret convergence curves over several random seeds, and to construct and read a Pareto front of two conflicting objectives.
 
 ## Week at a glance
 
 ```mermaid
 flowchart LR
+  I["Intelligent optimisation: evolutionary and swarm methods"] --> K["Problem classes: objectives and variables"]
+  K --> D
   D["Design problem: variables, objective, constraints"] --> P["Population of candidate designs"]
   P --> S["Selection by fitness"]
   S --> X["Crossover and mutation"]
@@ -38,22 +40,23 @@ flowchart LR
 
 | Material | What it contains | Link |
 |---|---|---|
-| Lecture page | Six sections with formulas, seven worked examples, four knowledge checks, an animation, a figure and six review cards | [Open the lecture page](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html) |
+| Lecture page | Seven sections with formulas, eight worked examples, five knowledge checks, an animation, three figures and six review cards | [Open the lecture page](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html) |
 | Lecture notes | The printable version of the week: the lecture with its formulas and worked examples, Python step 5 and the outputs of its code, followed by the discipline challenges and the tasks | [Open the PDF](Week05_Lecture_Notes.pdf) |
-| Interactive lab | *Evolution lab: Genetic algorithms, differential evolution and Pareto fronts*, with six interactive parts, a self-assessment of six questions, three reflection prompts and an exportable learning log | [Open the lab](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lab.html) |
+| Interactive lab | *Evolution lab: Genetic algorithms, differential evolution and Pareto fronts*, with eight interactive parts, a self-assessment of six questions, three reflection prompts and an exportable learning log | [Open the lab](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lab.html) |
 | Colab notebook | Python step 5: Random numbers, arrays and genetic operators, followed by six hands-on sections with exercises and immediate feedback | [Open in Colab](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb), [view on GitHub](NB05_evolutionary_design.ipynb) |
 
 ## Contents
 
 | Lecture page | Colab notebook |
 |---|---|
-| [Optimisation problems in engineering design](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#optimisation-problems-in-engineering-design) | [Python step 5: Random numbers, arrays and genetic operators](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=python-step) |
-| [Genetic algorithms](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#genetic-algorithms) | [1. The design problem](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-1) |
-| [Differential evolution and other real-valued methods](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#differential-evolution-and-other-real-valued-methods) | [2. The design space](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-2) |
-| [Constraints](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#constraints) | [3. A real-coded genetic algorithm](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-3) |
-| [Multiple objectives and Pareto optimality](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#multiple-objectives-and-pareto-optimality) | [4. One run proves little: ten seeds](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-4) |
-| [Evolution at work](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#evolution-at-work) | [5. Differential evolution in SciPy](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-5) |
-| [Review cards](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#review-cards) | [6. Two objectives: mass and deflection](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-6) |
+| [Intelligent optimisation](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#intelligent-optimisation) | [Python step 5: Random numbers, arrays and genetic operators](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=python-step) |
+| [Optimisation problems in engineering design](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#optimisation-problems-in-engineering-design) | [1. The design problem](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-1) |
+| [Genetic algorithms](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#genetic-algorithms) | [2. The design space](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-2) |
+| [Differential evolution and other real-valued methods](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#differential-evolution-and-other-real-valued-methods) | [3. A real-coded genetic algorithm](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-3) |
+| [Constraints](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#constraints) | [4. One run proves little: ten seeds](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-4) |
+| [Multiple objectives and Pareto optimality](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#multiple-objectives-and-pareto-optimality) | [5. Differential evolution in SciPy](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-5) |
+| [Evolution at work](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#evolution-at-work) | [6. Two objectives: mass and deflection](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-05/NB05_evolutionary_design.ipynb#scrollTo=section-6) |
+| [Review cards](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-05/lecture.html#review-cards) |  |
 
 The links of the notebook column open the notebook at the chosen part. Most parts use the setup cell and the results of the parts above them: Runtime > Run before (Ctrl+F8) in Colab runs those cells first. If they have not run in the current session, the first code cell of the part stops with a message.
 
@@ -121,4 +124,4 @@ Both assignments are optional. During an active semester, the weekly task can be
 
 ---
 
-<sub>Artificial Intelligence Applications in Engineering. Prof. Dr. Utku Kose, Süleyman Demirel University. ORCID [0000-0002-9652-6415](https://orcid.org/0000-0002-9652-6415). Content licensed under CC BY 4.0, code under MIT. This course is updated in line with current developments in the field. Last update: October 2026.</sub>
+<sub>Artificial Intelligence Applications in Engineering. Prof. Dr. Utku Kose, Süleyman Demirel University. ORCID [0000-0002-9652-6415](https://orcid.org/0000-0002-9652-6415). Content licensed under CC BY 4.0, code under MIT. This course is updated in line with current developments in the field. First version: September 2026. Last update: December 2026.</sub>

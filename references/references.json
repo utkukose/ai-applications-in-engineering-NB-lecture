@@ -100,6 +100,17 @@
   "pages": "eaau0323",
   "doi": "10.1126/science.aau0323"
  },
+ "blum2003": {
+  "type": "article",
+  "authors": "Blum, C., & Roli, A.",
+  "year": 2003,
+  "title": "Metaheuristics in combinatorial optimization: Overview and conceptual comparison",
+  "venue": "ACM Computing Surveys",
+  "volume": "35",
+  "issue": "3",
+  "pages": "268-308",
+  "doi": "10.1145/937503.937505"
+ },
  "bock2004data": {
   "type": "dataset",
   "authors": "Bock, R.",
@@ -146,6 +157,17 @@
   "year": 1984,
   "title": "Classification and Regression Trees",
   "publisher": "Wadsworth"
+ },
+ "breiman1996": {
+  "type": "article",
+  "authors": "Breiman, L.",
+  "year": 1996,
+  "title": "Bagging predictors",
+  "venue": "Machine Learning",
+  "volume": "24",
+  "issue": "2",
+  "pages": "123-140",
+  "doi": "10.1007/BF00058655"
  },
  "breiman2001rf": {
   "type": "article",
@@ -409,6 +431,17 @@
   "pages": "21-27",
   "doi": "10.1109/TIT.1967.1053964"
  },
+ "croes1958": {
+  "type": "article",
+  "authors": "Croes, G. A.",
+  "year": 1958,
+  "title": "A method for solving traveling-salesman problems",
+  "venue": "Operations Research",
+  "volume": "6",
+  "issue": "6",
+  "pages": "791-812",
+  "doi": "10.1287/opre.6.6.791"
+ },
  "ctms": {
   "type": "web",
   "authors": "University of Michigan, Carnegie Mellon University, & University of Detroit Mercy",
@@ -604,6 +637,17 @@
   "pages": "17-37",
   "doi": "10.1016/0004-3702(82)90020-0"
  },
+ "friedman2001": {
+  "type": "article",
+  "authors": "Friedman, J. H.",
+  "year": 2001,
+  "title": "Greedy function approximation: A gradient boosting machine",
+  "venue": "The Annals of Statistics",
+  "volume": "29",
+  "issue": "5",
+  "pages": "1189-1232",
+  "doi": "10.1214/aos/1013203451"
+ },
  "gaing2004": {
   "type": "article",
   "authors": "Gaing, Z.-L.",
@@ -638,6 +682,17 @@
   "title": "Understanding the difficulty of training deep feedforward neural networks",
   "venue": "Proceedings of the Thirteenth International Conference on Artificial Intelligence and Statistics, PMLR 9",
   "pages": "249-256"
+ },
+ "glover1986": {
+  "type": "article",
+  "authors": "Glover, F.",
+  "year": 1986,
+  "title": "Future paths for integer programming and links to artificial intelligence",
+  "venue": "Computers & Operations Research",
+  "volume": "13",
+  "issue": "5",
+  "pages": "533-549",
+  "doi": "10.1016/0305-0548(86)90048-1"
  },
  "goldberg1989": {
   "type": "book",
@@ -1368,6 +1423,17 @@
   "title": "QSAR biodegradation [Dataset]. UCI Machine Learning Repository, ID 254",
   "doi": "10.24432/C5H60M"
  },
+ "mantegna1994": {
+  "type": "article",
+  "authors": "Mantegna, R. N.",
+  "year": 1994,
+  "title": "Fast, accurate algorithm for numerical simulation of Lévy stable stochastic processes",
+  "venue": "Physical Review E",
+  "volume": "49",
+  "issue": "5",
+  "pages": "4677-4683",
+  "doi": "10.1103/PhysRevE.49.4677"
+ },
  "matzka2020": {
   "type": "inproceedings",
   "authors": "Matzka, S.",
@@ -1452,6 +1518,16 @@
   "title": "Perceptrons: An Introduction to Computational Geometry",
   "publisher": "MIT Press"
  },
+ "mirjalili2014": {
+  "type": "article",
+  "authors": "Mirjalili, S., Mirjalili, S. M., & Lewis, A.",
+  "year": 2014,
+  "title": "Grey wolf optimizer",
+  "venue": "Advances in Engineering Software",
+  "volume": "69",
+  "pages": "46-61",
+  "doi": "10.1016/j.advengsoft.2013.12.007"
+ },
  "mnih2015": {
   "type": "article",
   "authors": "Mnih, V., Kavukcuoglu, K., Silver, D., et al.",
@@ -1496,6 +1572,15 @@
   "title": "Trends in atmospheric carbon dioxide: Mauna Loa CO2 monthly mean data. NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography",
   "url": "https://gml.noaa.gov/ccgg/trends/"
  },
+ "nocedal2006": {
+  "type": "book",
+  "authors": "Nocedal, J., & Wright, S. J.",
+  "year": 2006,
+  "title": "Numerical Optimization",
+  "doi": "10.1007/978-0-387-40065-5",
+  "publisher": "Springer",
+  "edition": "2nd ed."
+ },
  "openmeteo": {
   "type": "web",
   "authors": "Open-Meteo",
@@ -1522,6 +1607,13 @@
   "issue": "1",
   "pages": "33-55",
   "doi": "10.1109/TIV.2016.2578706"
+ },
+ "papadimitriou1982": {
+  "type": "book",
+  "authors": "Papadimitriou, C. H., & Steiglitz, K.",
+  "year": 1982,
+  "title": "Combinatorial Optimization: Algorithms and Complexity",
+  "publisher": "Prentice-Hall"
  },
  "paszke2019": {
   "type": "inproceedings",
@@ -1681,6 +1773,17 @@
   "issue": "6",
   "pages": "386-408",
   "doi": "10.1037/h0042519"
+ },
+ "rosenkrantz1977": {
+  "type": "article",
+  "authors": "Rosenkrantz, D. J., Stearns, R. E., & Lewis, P. M., II",
+  "year": 1977,
+  "title": "An analysis of several heuristics for the traveling salesman problem",
+  "venue": "SIAM Journal on Computing",
+  "volume": "6",
+  "issue": "3",
+  "pages": "563-581",
+  "doi": "10.1137/0206041"
  },
  "ross2017": {
   "type": "book",
@@ -2100,6 +2203,28 @@
   "year": 2017,
   "title": "Fashion-MNIST: A novel image dataset for benchmarking machine learning algorithms",
   "arxiv": "1708.07747"
+ },
+ "yang2009cuckoo": {
+  "type": "inproceedings",
+  "authors": "Yang, X.-S., & Deb, S.",
+  "year": 2009,
+  "title": "Cuckoo search via Lévy flights",
+  "venue": "2009 World Congress on Nature & Biologically Inspired Computing (NaBIC)",
+  "pages": "210-214",
+  "doi": "10.1109/NABIC.2009.5393690",
+  "publisher": "IEEE"
+ },
+ "yang2009firefly": {
+  "type": "incollection",
+  "authors": "Yang, X.-S.",
+  "year": 2009,
+  "title": "Firefly algorithms for multimodal optimization",
+  "venue": "Stochastic Algorithms: Foundations and Applications (O. Watanabe & T. Zeugmann, Eds.)",
+  "series": "Lecture Notes in Computer Science",
+  "volume": "5792",
+  "pages": "169-178",
+  "doi": "10.1007/978-3-642-04944-6_14",
+  "publisher": "Springer"
  },
  "yasunobu1985": {
   "type": "incollection",

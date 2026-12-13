@@ -1,6 +1,6 @@
 <div align="center">
 
-# Week 06: Swarm Intelligence: Particles, Ants and Bees
+# Week 06: Swarm Intelligence: Continuous and Combinatorial Optimisation
 
 **Artificial Intelligence Applications in Engineering (MUH-920 Mühendislikte Yapay Zeka Uygulamaları)**<br>Prof. Dr. Utku Kose, Süleyman Demirel University
 

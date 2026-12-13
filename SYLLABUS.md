@@ -36,8 +36,8 @@ First-year mathematics: functions, derivatives, vectors and matrices at an intro
 | 2 | Problem Solving by Search: Routes, Plans and Paths | Step 2: Lists, tuples and loops |
 | 3 | Knowledge, Rules and Expert Systems | Step 3: Dictionaries and functions |
 | 4 | Fuzzy Logic and Fuzzy Control | Step 4: NumPy arrays and first plots |
-| 5 | Evolutionary Computation for Engineering Design | Step 5: Random numbers, arrays and genetic operators |
-| 6 | Swarm Intelligence: Particles, Ants and Bees | Step 6: Classes, objects and probabilistic choice |
+| 5 | Intelligent Optimisation: Evolutionary Computation for Engineering Design | Step 5: Random numbers, arrays and genetic operators |
+| 6 | Swarm Intelligence: Continuous and Combinatorial Optimisation | Step 6: Classes, objects and probabilistic choice |
 | 7 | Learning from Data: The Machine Learning Workflow and Regression | Step 7: Tables with pandas and honest evaluation with scikit-learn |
 | 8 | Classification and Evaluation: Defects, Failures and Grades | Step 8: Grouping, counting and evaluation functions |
 | 9 | Patterns without Labels: Clustering, Signals and Anomaly Detection | Step 9: Signals, features and clustering with NumPy |

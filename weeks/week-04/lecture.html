@@ -36,7 +36,7 @@ blockquote{margin:1.1rem 0;padding:.6rem 1rem;border-left:4px solid var(--c2);ba
 table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.93rem;background:var(--panel)}
 th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
 th{background:var(--band)}
-.tablewrap{overflow-x:auto}
+.tablewrap{overflow-x:auto;position:relative}
 img{max-width:100%;height:auto}
 figure{margin:1.3rem 0}
 figure img{border:1px solid var(--line);border-radius:4px;background:#fff}
@@ -96,7 +96,7 @@ footer.sig p{max-width:none}
 @media (max-width:720px){.hero{grid-template-columns:1fr}.ctl{min-width:140px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.lec-tools,.tabs,nav,.btn{display:none}}
-a.btn{display:inline-block;text-decoration:none}.next{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:6px;padding:2px 16px 12px;margin:2.2rem 0}.next h2,.pycorner h2{margin-top:.9rem}.next .btn,.pycorner .btn{margin:4px 6px 4px 0}.refs{margin-top:2rem}.eq{overflow-x:auto;overflow-y:hidden;margin:.5rem 0;padding:2px 0}.eq .katex-display{margin:.2em 0}.katex{font-size:1.06em}.calc-table td,.calc-table th{text-align:center}h3.formulas{border-top:1px solid var(--line);padding-top:.9rem;margin-top:1.8rem}</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"></head><body><div class="wrap">
+a.btn{display:inline-block;text-decoration:none}.next{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:6px;padding:2px 16px 12px;margin:2.2rem 0}.next h2,.pycorner h2{margin-top:.9rem}.next .btn,.pycorner .btn{margin:4px 6px 4px 0}.refs{margin-top:2rem}.eq{overflow-x:auto;overflow-y:hidden;margin:.5rem 0;padding:2px 0;position:relative}.eq .katex-display{margin:.2em 0}.katex{font-size:1.06em}.calc-table td,.calc-table th{text-align:center}h3.formulas{border-top:1px solid var(--line);padding-top:.9rem;margin-top:1.8rem}</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"></head><body><div class="wrap">
 <header class="top"><p class="course">Artificial Intelligence Applications in Engineering (MUH-920), week 4 of 14</p><h1>Fuzzy Logic and Fuzzy Control</h1><p class="who">Prof. Dr. Utku Kose, Süleyman Demirel University</p><nav><a href="../../index.html">Course home</a><a href="https://github.com/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-04/README.md">Week overview</a><a href="lab.html">Interactive lab</a><a href="https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-04/NB04_fuzzy_control.ipynb">Colab notebook</a><a href="Week04_Lecture_Notes.pdf">PDF notes</a></nav></header>
 <div class="lec-tools"><div class="lec-prog"><span class="lec-bar"><i></i></span><span class="lec-txt" aria-live="polite"></span></div></div>
 <article class="lecture"><h2 id="vagueness-and-fuzzy-sets">Vagueness and fuzzy sets</h2>

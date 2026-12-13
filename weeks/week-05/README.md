@@ -1,6 +1,6 @@
 <div align="center">
 
-# Week 05: Evolutionary Computation for Engineering Design
+# Week 05: Intelligent Optimisation: Evolutionary Computation for Engineering Design
 
 **Artificial Intelligence Applications in Engineering (MUH-920 Mühendislikte Yapay Zeka Uygulamaları)**<br>Prof. Dr. Utku Kose, Süleyman Demirel University
 

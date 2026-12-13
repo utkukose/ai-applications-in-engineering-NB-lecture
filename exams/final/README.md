@@ -13,7 +13,7 @@ The final project applies the learning methods of the second half of the course 
 
 ## Learning outcomes assessed
 
-Course learning outcomes 4 to 9 (see the course README).
+Course learning outcomes 4 to 9 (see the [syllabus](../../SYLLABUS.md#learning-outcomes)).
 
 ## Options
 

@@ -46,7 +46,7 @@ flowchart LR
 |---|---|---|
 | Lecture page | Nine sections, seven of them with formulas, ten worked examples, six knowledge checks, an animation, three figures and six review cards | [Open the lecture page](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-06/lecture.html) |
 | Lecture notes | The printable version of the week: the lecture with its formulas and worked examples, Python step 6 and the outputs of its code, followed by the discipline challenges and the tasks | [Open the PDF](Week06_Lecture_Notes.pdf) |
-| Interactive lab | *Swarm lab: Particles, a motor controller and an ant colony*, with ten interactive parts, a self-assessment of six questions, three reflection prompts and an exportable learning log | [Open the lab](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-06/lab.html) |
+| Interactive lab | *Swarm lab: Five continuous methods, a motor controller and an ant colony for tours*, with ten interactive parts, a self-assessment of six questions, three reflection prompts and an exportable learning log | [Open the lab](https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-06/lab.html) |
 | Colab notebook | Python step 6: Classes, objects and probabilistic choice, followed by five hands-on sections with exercises and immediate feedback | [Open in Colab](https://colab.research.google.com/github/utkukose/ai-applications-in-engineering-NB-lecture/blob/main/weeks/week-06/NB06_swarm_intelligence.ipynb), [view on GitHub](NB06_swarm_intelligence.ipynb) |
 
 ## Contents
@@ -80,7 +80,7 @@ The links of the notebook column open the notebook at the chosen part. Most part
 
 ## Preview
 
-<table><tr><td colspan="2"><a href="https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-06/lab.html"><img src="screenshots/lab.png" alt="Screenshot of the Week 6 interactive lab"></a><br><sub>Interactive lab: Swarm lab: Particles, a motor controller and an ant colony</sub></td></tr><tr><td width="50%"><img src="screenshots/nb_1.png" alt="Output 1 of the Week 6 notebook"></td><td width="50%"><img src="screenshots/nb_2.png" alt="Output 2 of the Week 6 notebook"></td></tr><tr><td colspan="2"><sub>Outputs of the executed Colab notebook</sub></td></tr></table>
+<table><tr><td colspan="2"><a href="https://utkukose.github.io/ai-applications-in-engineering-NB-lecture/weeks/week-06/lab.html"><img src="screenshots/lab.png" alt="Screenshot of the Week 6 interactive lab"></a><br><sub>Interactive lab: Swarm lab: Five continuous methods, a motor controller and an ant colony for tours</sub></td></tr><tr><td width="50%"><img src="screenshots/nb_1.png" alt="Output 1 of the Week 6 notebook"></td><td width="50%"><img src="screenshots/nb_2.png" alt="Output 2 of the Week 6 notebook"></td></tr><tr><td colspan="2"><sub>Outputs of the executed Colab notebook</sub></td></tr></table>
 
 ## Discipline challenges
 

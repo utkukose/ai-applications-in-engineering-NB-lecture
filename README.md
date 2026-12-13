@@ -32,7 +32,7 @@ The [syllabus](SYLLABUS.md) sets out the course information and the MÜDEK align
 
 ## Use in other courses
 
-These materials were prepared for the undergraduate course Artificial Intelligence Applications in Engineering (Mühendislikte Yapay Zeka Uygulamaları) at Süleyman Demirel University. They are openly available: Anyone may use and adapt them in courses of related scope and for self-study, with attribution, under the CC BY 4.0 licence for content and the MIT licence for code. Instructors can reorder weeks: Weeks 2 to 6 are largely independent of each other, Weeks 7 and 8 are the foundation for Weeks 9 to 12, and Weeks 13 and 14 build on Week 10.
+These materials were prepared for the undergraduate course Artificial Intelligence Applications in Engineering (Mühendislikte Yapay Zeka Uygulamaları) at Süleyman Demirel University. They are openly available: Anyone may use and adapt them in courses of related scope and for self-study, with attribution, under the CC BY 4.0 licence for content and the MIT licence for code. Instructors can reorder weeks: Weeks 2 to 5 are largely independent of each other, and Week 6 builds on the introduction to intelligent optimisation in Week 5. Weeks 7 and 8 are the foundation for Weeks 9 to 12, and Weeks 13 and 14 build on Week 10.
 
 ## A look inside
 

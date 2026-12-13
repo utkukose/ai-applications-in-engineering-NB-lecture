@@ -13,7 +13,7 @@ The midterm project applies the methods of the first half of the course, search 
 
 ## Learning outcomes assessed
 
-Course learning outcomes 1, 2, 3 and 9 (see the course README).
+Course learning outcomes 1, 2, 3 and 9 (see the [syllabus](../../SYLLABUS.md#learning-outcomes)).
 
 ## Options
 
